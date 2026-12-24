@@ -1,0 +1,15 @@
+[tool.pylanguageclient]
+[tool.pyright]
+# Add tests directory to extra paths
+extraPaths = ["${workspaceFolder}/tests"]
+
+# Report unsed imports as errors (optional)
+# unusedImports = false
+
+[tool.pylanguageclient.stubPaths]
+python = "python311"
+
+[core]
+# Enable all checks
+reportUnknownMemberType = false
+reportUnknownVariableType = false
